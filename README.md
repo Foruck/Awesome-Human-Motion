@@ -1629,10 +1629,13 @@ An aggregation of human motion understanding research; feel free to contribute.
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2605.18553">StableHand</a>: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video, Zeng et al.</li>
     <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2605.17742">UST-Hand</a>: An Uncertainty-aware Spatiotemporal Point Cloud Interaction Network for 3D Self-supervised Hand Pose Estimation, Han et al.</li>
     <li><b>(FG 2026)</b> <a href="https://arxiv.org/abs/2605.15583">Unsupervised 3D Human Pose Estimation</a>: via Conditional Multi-view Ancestral Sampling, Goto et al.</li>
+    <li><b>(ICML 2026)</b> <a href="https://arxiv.org/abs/2605.13233">PULSE</a>: Doppler Prompting for Stable mmWave-based Human Pose Estimation, Zheng et al.</li>
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.24312">Unconstrained Multi-view Human Pose Estimation with Algebraic Priors</a>, Qin et al.</li>
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.08921">TAIHRI</a>: Task-Aware 3D Human Keypoints Localization for Close-Range Human-Robot Interaction, Li et al.</li>
     <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2604.08543">E-3DPSM</a>: A State Machine for Event-Based Egocentric 3D Human Pose Estimation, Deshmukh et al.</li>
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.03299">MoViD</a>: View-Invariant 3D Human Pose Estimation via Motion-View Disentanglement, Liu et al.</li>
+    <li><b>(ICME 2026)</b> <a href="https://arxiv.org/abs/2603.08236">Why Learn What Physics Already Knows?</a> Realizing Agile mmWave-based Human Pose Estimation via Physics-Guided Preprocessing, Zheng et al.</li>
+    <li><b>(IMWUT 2026)</b> <a href="https://arxiv.org/abs/2512.23054">PPPR</a>: Person Parametric Physics-informed Representation for mmWave-based Human Pose Estimation, Zheng et al.</li>
     <li><b>(CVPR 2025)</b> <a href="https://arxiv.org/pdf/2504.04708">SapiensID</a>: Foundation for Human Recognition, Kim et al.</li>
     <li><b>(CVPR 2025)</b> <a href="https://aviralchharia.github.io/MV-SSM/">MV-SSM</a>: Multi-View State Space Modeling for 3D Human Pose Estimation, Chharia et al.</li>
     <li><b>(CVPR 2025)</b> <a href="https://arxiv.org/abs/2412.10235">EnvPoser</a>: Environment-aware Realistic Human Motion Estimation from Sparse Observations with Uncertainty Modeling, Xia et al.</li>
