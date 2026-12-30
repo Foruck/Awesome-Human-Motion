@@ -27,6 +27,7 @@ An aggregation of human motion understanding research; feel free to contribute.
 <summary></summary>
 <ul style="margin-left: 5px;">
 <li><b>(JEB 2025)</b> <a href="https://journals.biologists.com/jeb/article/228/Suppl_1/JEB248125/367009/Behavioural-energetics-in-human-locomotion-how">McAllister et al</a>: Behavioural energetics in human locomotion: how energy use influences how we move, McAllister et al.</li>
+<li><b>(TPAMI 2025)</b> <a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file">Human Motion Video Generation</a>: A Survey, Xue et al.</li>
 <li><b>(ICER 2025)</b> <a href="https://arxiv.org/abs/2412.10458">Zhao et al</a>: Motion Generation Review: Exploring Deep Learning for Lifelike Animation with Manifold, Zhao et al.</li>
 <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.19255">Advances in 4D Representation</a>: Geometry, Motion, and Interaction, Zhao et al.</li>
 <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2507.05419">Motion Generation</a>: A Survey of Generative Approaches and Benchmarks, Khani et al.</li>
@@ -38,8 +39,7 @@ An aggregation of human motion understanding research; feel free to contribute.
 <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2502.08556">Human-Centric Foundation Models</a>: Perception, Generation and Agentic Modeling, Tang et al.</li>
 <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2501.02116">Humanoid Locomotion and Manipulation</a>: Current Progress and Challenges in Control, Planning, and Learning, Gu et al.</li>
 <li><b>(ArXiv 2024)</b> <a href="https://arxiv.org/abs/2407.08428">A Comprehensive Survey on Human Video Generation</a>: Challenges, Methods, and Insights, Lei et al.</li>
-<li><b>(ArXiv 2024)</b> <a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file">Human Motion Video Generation</a>: A survey, Xue et al.</li>
-<li><b>(Neurocomputing)</b> <a href="https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation?tab=readme-ov-file">Deep Learning for 3D Human Pose Estimation and Mesh Recovery</a>: A survey, Liu et al.</li>
+<li><b>(Neurocomputing 2024)</b> <a href="https://arxiv.org/abs/2402.18844">Deep Learning for 3D Human Pose Estimation and Mesh Recovery</a>: A survey, Liu et al.</li>
 <li><b>(TVCG 2024)</b> <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10230894">Loi et al</a>: Machine Learning Approaches for 3D Motion Synthesis and Musculoskeletal Dynamics Estimation: A Survey, Loi et al.</li>
 <li><b>(T-PAMI 2023)</b> <a href="https://arxiv.org/abs/2307.10894">Zhu et al</a>: Human Motion Generation: A Survey, Zhu et al.</li>
 </ul>
@@ -90,8 +90,8 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2603.11605">LaMoGen</a>: Language to Motion Generation Through LLM-Guided Symbolic Inference, Jiang et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.09611">ParTY</a>: Part-Guidance for Expressive Text-to-Motion Synthesis, Heo et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.08590">PRISM</a>: Streaming Human Motion Generation with Per-Joint Latent Decomposition, Ling et al.</li>
-        <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2602.18057">CMDM</a>: Causal Motion Diffusion Models for Autoregressive Motion Generation, Yu et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.18057">TCA-T2M</a>: Temporal Consistency-Aware Text-to-Motion Generation, Wang et al.</li>
+        <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2602.22594">CMDM</a>: Causal Motion Diffusion Models for Autoregressive Motion Generation, Yu et al.</li>
+        <li><b>(Visual Intelligence 2026)</b> <a href="https://arxiv.org/abs/2602.18057">TCA-T2M</a>: Temporal Consistency-Aware Text-to-Motion Generation, Wang et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.18199">DMC</a>: A Self-Supervised Approach on Motion Calibration for Enhancing Physical Plausibility in Text-to-Motion, Shim et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.04188">DiMo</a>: Discrete Diffusion Modeling for Motion Generation and Understanding, Zhang et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.08337">LG-Tok</a>: Language-Guided Transformer Tokenizer for Human Motion Generation, Yan et al.</li>
@@ -190,9 +190,9 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.26794">The Quest for Generalizable Motion Generation</a>: Data, Model, and Evaluation, Lin et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.01200">MoSa</a>: Motion Generation with Scalable Autoregressive Modeling, Liu et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.19789">OmniMotion-X</a>: Versatile Multimodal Whole-Body Motion Generation, Xu et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.06988">OmniMotion</a>: Multimodal Motion Generation with Continuous Masked Autoregression, Li et al.</li>
+        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.14954">OmniMotion</a>: Multimodal Motion Generation with Continuous Masked Autoregression, Li et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.06988">No MoCap Needed</a>: Post-Training Motion Diffusion Models with Reinforcement Learning using Only Textual Prompts, Girolamo et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2509.24099">Pulp Motion</a>: Framing-aware multimodal camera and human motion generation, Courant et al.</li>
+        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.05097">Pulp Motion</a>: Framing-aware multimodal camera and human motion generation, Courant et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.03200">MonSTeR</a>: a Unified Model for Motion, Scene, Text Retrieval, Collorone et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.02722">MoGIC</a>: Boosting Motion Generation via Intention Understanding and Visual Context, Shi et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2509.24099">Gupta et al</a>: Unified Multi-Modal Interactive & Reactive 3D Motion Generation via Rectified Flow, Gupta et al.</li>
@@ -305,7 +305,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ECCV 2024)</b> <a href="https://github.com/qrzou/ParCo">ParCo</a>: Part-Coordinating Text-to-Motion Synthesis, Zou et al.</li>
         <li><b>(ECCV 2024)</b> <a href="https://arxiv.org/abs/2407.11532">Sampieri et al</a>: Length-Aware Motion Synthesis via Latent Diffusion, Sampieri et al.</li>
         <li><b>(ECCV 2024)</b> <a href="https://github.com/line/ChronAccRet">ChroAccRet</a>: Chronologically Accurate Retrieval for Temporal Grounding of Motion-Language Models, Fujiwara et al.</li>
-        <li><b>(ECCV 2024)</b> <a href="https://idigitopia.github.io/projects/mhc/">MHC</a>: Generating Physically Realistic and Directable Human Motions from Multi-Modal Inputs, Liu et al.</li>
+        <li><b>(ECCV 2024)</b> <a href="https://idigitopia.github.io/projects/mhc/">MHC</a>: Generating Physically Realistic and Directable Human Motions from Multi-Modal Inputs, Shrestha et al.</li>
         <li><b>(ECCV 2024)</b> <a href="https://github.com/moonsliu/Pro-Motion">ProMotion</a>: Plan, Posture and Go: Towards Open-vocabulary Text-to-Motion Generation, Liu et al.</li>
         <li><b>(ECCV 2024)</b> <a href="https://arxiv.org/abs/2406.10740">FreeMotion</a>: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models, Zhang et al.</li>
         <li><b>(ECCV 2024)</b> <a href="https://eccv.ecva.net/virtual/2024/poster/266">Text Motion Translator</a>: A Bi-Directional Model for Enhanced 3D Human Motion Generation from Open-Vocabulary Descriptions, Qian et al.</li>
@@ -505,7 +505,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ICCV 2025)</b> <a href="https://syncdiff.github.io/">SyncDiff</a>: Synchronized Motion Diffusion for Multi-Body Human-Object Interaction Synthesis, He et al.</li>
         <li><b>(ICCV 2025)</b> <a href="https://hoifhli.github.io/">Wu et al</a>: Human-Object Interaction from Human-Level Instructions, Wu et al.</li>
         <li><b>(ICCV 2025)</b> <a href="https://jiaxin-lu.github.io/humoto/">HUMOTO</a>: A 4D Dataset of Mocap Human Object Interactions, Lu et al.</li>
-        <li><b>(SIGGRAPH 2025)</b> <a href="hhttps://arxiv.org/abs/2504.21216">PhysicsFC</a>: Learning User-Controlled Skills for a Physics-Based Football Player Controller, Kim et al.</li>
+        <li><b>(SIGGRAPH 2025)</b> <a href="https://arxiv.org/abs/2504.21216">PhysicsFC</a>: Learning User-Controlled Skills for a Physics-Based Football Player Controller, Kim et al.</li>
         <li><b>(SIGGRAPH 2025)</b> <a href="https://arxiv.org/abs/2505.02094">SkillMimic-v2</a>: Learning Robust and Generalizable Interaction Skills from Sparse and Noisy Demonstrations, Yu et al.</li>
         <li><b>(Bioengineering 2025)</b> <a href="https://www.mdpi.com/2306-5354/12/3/317">MeLLO</a>: The Utah Manipulation and Locomotion of Large Objects (MeLLO) Data Library, Luttmer et al.</li>
         <li><b>(CVPR 2025)</b> <a href="https://arxiv.org/abs/2503.13130">ChainHOI</a>: Joint-based Kinematic Chain Modeling for Human-Object Interaction Generation, Zeng et al.</li>
@@ -542,7 +542,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://hoipage.github.io/">HOI-PAGE</a>: Zero-Shot Human-Object Interaction Generation with Part Affordance Guidance, Li et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://yw0208.github.io/hosig/">HOSIG</a>: Full-Body Human-Object-Scene Interaction Generation, Yao et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://phj128.github.io/page/CoDA/index.html">CoDA</a>: Coordinated Diffusion Noise Optimization for Whole-Body Manipulation of Articulated Objects, Pi et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2505.19086">MaskedManipulator</a>: Versatile Whole-Body Control for Loco-Manipulation, Tessler et al.</li>
+        <li><b>(SIGGRAPH Asia 2025)</b> <a href="https://arxiv.org/abs/2505.19086">MaskedManipulator</a>: Versatile Whole-Body Manipulation, Tessler et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2505.12774">UniHM</a>: Universal Human Motion Generation with Object Interactions in Indoor Scenes, Geng et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.23121">EJIM</a>: Efficient Explicit Joint-level Interaction Modeling with Mamba for Text-guided HOI Generation, Huang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://thorin666.github.io/projects/ZeroHOI/">ZeroHOI</a>: Zero-Shot Human-Object Interaction Synthesis with Multimodal Priors, Lou et al.</li>
@@ -694,6 +694,7 @@ An aggregation of human motion understanding research; feel free to contribute.
 <ul style="margin-left: 5px;">
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2605.04662">Contact Matrix</a>: Enhancing Dance Motion Synthesis with Precise Interaction Modeling, Chen et al.</li>
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.20336">Stability-Driven Motion Generation for Object-Guided Human-Human Co-Manipulation</a>, Xu et al.</li>
+    <li><b>(CVPR 2026)</b> <a href="https://mamma.is.tue.mpg.de/">MAMMA</a>: Markerless Accurate Multi-person Motion Acquisition, Cuevas-Velasquez et al.</li>
     <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2604.01082">ReMoGen</a>: Real-time Human Interaction-to-Reaction Generation via Modular Learning from Diverse Data, Ye et al.</li>
     <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2603.11346">Learning to Assist</a>: Physics-Grounded Human-Human Control via Multi-Agent Reinforcement Learning, Shibata et al.</li>
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.02856">Rhythm</a>: Learning Interactive Whole-Body Control for Dual Humanoids, Chen et al.</li>
@@ -713,9 +714,8 @@ An aggregation of human motion understanding research; feel free to contribute.
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.19692">Interact2Ar</a>: Full-Body Human-Human Interaction Generation via Autoregressive Diffusion Models, Ruiz-Ponce et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.06504">Text2Interact</a>: High-Fidelity and Diverse Text-to-Two-Person Interaction Generation, Wu et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2509.05747">InterAct</a>: A Large-Scale Dataset of Dynamic, Expressive and Interactive Activities between Two People in Daily Scenarios, Ho et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.22554">E-React</a>: Towards Emotionally Controlled Synthesis of Human Reactions, Zhu et al.</li>
+    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2508.06093">E-React</a>: Towards Emotionally Controlled Synthesis of Human Reactions, Zhu et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.22554">Seamless Interaction</a>: Dyadic Audiovisual Motion Modeling and Large-Scale Dataset, Agrawal et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.13040">MAMMA</a>: Markerless & Automatic Multi-Person Motion Action Capture, Cuevas-Velasquez et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://yw0208.github.io/physiinter/">PhysInter</a>: Integrating Physical Mapping for High-Fidelity Human Interaction Generation, Yao et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.03084">InterMamba</a>: Efficient Human-Human Interaction Generation with Adaptive Spatio-Temporal Mamba, Wu et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2505.11334">MARRS</a>: MaskedAutoregressive Unit-based Reaction Synthesis, Wang et al.</li>
@@ -756,22 +756,23 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2606.19769">Data Standards for Humanoid Robotics</a>: The Missing Infrastructure for Physical AI, Liu et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2606.08278">SIMPLE</a>: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation, Wei et al.</li>
         <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2605.26241">RoMo</a>: A Large-Scale, Richly Organized Dataset and Semantic Taxonomy for Human Motion Generation, Zhang et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.20157">HumanScore</a>: Benchmarking Human Motions in Generated Videos, Fang et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.12765">A Dataset and Evaluation for Complex 4D Markerless Human Motion Capture</a>, Park et al.</li>
+        <li><b>(NeurIPS 2026)</b> <a href="https://cs.stanford.edu/~xtiange/projects/humanscore/">HumanScore</a>: Benchmarking Human Motions in Generated Videos, Xiang, Fang et al.</li>
+        <li><b>(CVPR Workshop 2026)</b> <a href="https://parkyeeun23.github.io/HUM4D/">A Dataset and Evaluation for Complex 4D Markerless Human Motion Capture</a>, Park et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.06181">Towards Motion Turing Test</a>: Evaluating Human-Likeness in Humanoid Robots, Li et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.05993">Moving Through Clutter</a>: Scaling Data Collection and Benchmarking for 3D Scene-Aware Humanoid Locomotion via Virtual Reality, Wang et al.</li>
+        <li><b>(IJRR 2026)</b> <a href="https://k2muse.github.io/">K2MUSE</a>: A human lower-limb multimodal walking dataset spanning task and acquisition variability for rehabilitation robotics, Li et al.</li>
     </ul></details>
     <details open>
     <summary><h3>2025</h3></summary>
     <ul style="margin-left: 5px;">
         <li><b>(ICCV 2025)</b> <a href="https://arxiv.org/abs/2508.08179">PP-Motion</a>: Physical-Perceptual Fidelity Evaluation for Human Motion Generation, Zhao et al.</li>
         <li><b>(ICCV 2025)</b> <a href="https://gprerit96.github.io/mdd-page/">MDD</a>: A Dataset for Text-and-Music Conditioned Duet Dance Generation, Gupta et al.</li>
-        <li><b>(ACM MM 2025)</b> <a href="https://liangxuy.github.io/InterVLA/">Perceiving and Acting in First-Person</a>: A Dataset and Benchmark for Egocentric Human-Object-Human Interactions, Xu et al.</li>
+        <li><b>(ICCV 2025)</b> <a href="https://liangxuy.github.io/InterVLA/">Perceiving and Acting in First-Person</a>: A Dataset and Benchmark for Egocentric Human-Object-Human Interactions, Xu et al.</li>
         <li><b>(Bioengineering 2025)</b> <a href="https://www.mdpi.com/2306-5354/12/3/317">MeLLO</a>: The Utah Manipulation and Locomotion of Large Objects (MeLLO) Data Library, Luttmer et al.</li>
         <li><b>(CVPR 2025)</b> <a href="https://fudan-generative-vision.github.io/OpenHumanVid/#/">OpenHumanVid</a>: A Large-Scale High-Quality Dataset for Enhancing Human-Centric Video Generation, Xu et al.</li>
         <li><b>(CVPR 2025)</b> <a href="https://github.com/wzyabcas/InterAct">InterAct</a>: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation, Xu et al.</li>
         <li><b>(CVPR 2025)</b> <a href="https://nju-cite-mocaphumanoid.github.io/MotionPRO/">MotionPro</a>: Exploring the Role of Pressure in Human MoCap and Beyond, Ren et al.</li>
-        <li><b>(CVPR 2025)</b> <a href="https://shape-move.github.io/">GORP</a>: Real-Time Motion Generation with Rolling Prediction Models, Barquero et al.</li>
+        <li><b>(CVPR 2025)</b> <a href="https://barquerogerman.github.io/RPM/">GORP</a>: From Sparse Signal to Smooth Motion: Real-Time Motion Generation with Rolling Prediction Models, Barquero et al.</li>
         <li><b>(CVPR 2025)</b> <a href="http://www.lidarhumanmotion.net/climbingcap/">ClimbingCap</a>: ClimbingCap: Multi-Modal Dataset and Method for Rock Climbing in World Coordinate, Yan et al.</li>
         <li><b>(CVPR 2025)</b> <a href="https://atom-motion.github.io/">AtoM</a>: AToM: Aligning Text-to-Motion Model at Event-Level with GPT-4Vision Reward, Han et al.</li>
         <li><b>(CVPR 2025)</b> <a href="https://core4d.github.io/">CORE4D</a>: CORE4D: A 4D Human-Object-Human Interaction Dataset for Collaborative Object REarrangement, Zhang et al.</li>
@@ -785,12 +786,11 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2508.20491">CaddieSet</a>: A Golf Swing Dataset with Human Joint Features and Ball Information, Jung et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://github.com/GuangxunZhu/Waymo-3DSkelMo">Waymo-3DSkelMo</a>: A Multi-Agent 3D Skeletal Motion Dataset for Pedestrian Interaction Modeling in Autonomous Driving, Zhu et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://dorniwang.github.io/SpeakerVid-5M/">SpeakerVid-5M</a>: A Large-Scale High-Quality Dataset for audio-visual Dyadic Interactive Human Generation, Zhang et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2507.12905">AthleticsPose</a>: Authentic Sports Motion Dataset on Athletic Field and Evaluation of Monocular 3D Pose Estimation Ability, Suzuki et al.</li>
+        <li><b>(MMSports 2025)</b> <a href="https://github.com/SZucchini/AthleticsPose">AthleticsPose</a>: Authentic Sports Motion Dataset on Athletic Field and Evaluation of Monocular 3D Pose Estimation Ability, Suzuki et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://mmhu-benchmark.github.io/">MMHU</a>: A Massive-Scale Multimodal Benchmark for Human Behavior Understanding, Li et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.00043">FLEX</a>: A Large-Scale Multi-Modal Multi-Action Dataset for Fitness Action Quality Assessment, Yin et al.</li>
+        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.03198">FLEX</a>: A Largescale Multimodal, Multiview Dataset for Learning Structured Representations for Fitness Action Quality Assessment, Yin et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.00043">From Motion to Behavior</a>: Hierarchical Modeling of Humanoid Generative Behavior Control, Zhang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2505.23301">Rekik et al</a>: Quality assessment of 3D human animation: Subjective and objective evaluation, Rekik et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://k2muse.github.io/">K2MUSE</a>: A Large-scale Human Lower limb Dataset of Kinematics, Kinetics, amplitude Mode Ultrasound and Surface Electromyography, Li et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://rmd-hoi.github.io/">RMD-HOI</a>: Human-Object Interaction with Vision-Language Model Guided Relative Movement Dynamics, Deng et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.06522">SGA-INTERACT</a>: SGA-INTERACT: A3DSkeleton-based Benchmark for Group Activity Understanding in Modern Basketball Tactic, Yang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.05231">Kaiwu</a>: Kaiwu: A Multimodal Manipulation Dataset and Framework for Robot Learning and Human-Robot Interaction, Jiang et al.</li>
@@ -1064,15 +1064,16 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.07400">Xiang et al</a>: Perceptive Variable-Timing Footstep Planning for Humanoid Locomotion on Disconnected Footholds, Xiang et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.06775">HybridMimic</a>: Hybrid RL-Centroidal Control for Humanoid Motion Mimicking, Tay et al.</li>
         <li><b>(ICRA 2026)</b> <a href="https://arxiv.org/abs/2603.03067">CMoE</a>: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots, Ma et al.</li>
+        <li><b>(ICRA 2026)</b> <a href="https://arxiv.org/abs/2503.14637">KINESIS</a>: Motion Imitation for Human Musculoskeletal Locomotion, Simos et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.03751">IO-WBC</a>: Interaction-Aware Whole-Body Control for Compliant Object Transport, Zhang et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.05355">Cognition to Control</a>: Multi-Agent Learning for Human-Humanoid Collaborative Transport, Zhang et al.</li>
+        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.03768">Cognition to Control</a>: Multi-Agent Learning for Human-Humanoid Collaborative Transport, Zhang et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.05355">Omni-Manip</a>: Beyond-FOV Large-Workspace Humanoid Manipulation with Omnidirectional 3D Perception, Qu et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.05410">PhysiFlow</a>: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking, Qin et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.03733">X-Loco</a>: Towards Generalist Humanoid Locomotion Control via Synergetic Policy Distillation, Wang et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.03279">ULTRA</a>: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation, He et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.02856">Rhythm</a>: Learning Interactive Whole-Body Control for Dual Humanoids, Chen et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.01294">SLMP</a>: Spherical Latent Motion Prior for Physics-Based Simulated Humanoid Control, Tan et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.00913">Scaling Tasks, Not Samples</a>: Mastering Humanoid Control through Multi-Task Model-Based Reinforcement Learning, Liu et al.</li>
+        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.01452">Scaling Tasks, Not Samples</a>: Mastering Humanoid Control through Multi-Task Model-Based Reinforcement Learning, Liu et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.00913">Shi et al</a>: Minimalist Compliance Control, Shi et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2603.01126">Pro-HOI</a>: Perceptive Root-guided Humanoid-Object Interaction, Lin et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.23843">OmniXtreme</a>: Breaking the Generality Barrier in High-Dynamic Humanoid Control, Wang et al.</li>
@@ -1081,8 +1082,8 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.21666">Feng et al</a>: Biomechanical Comparisons Reveal Divergence of Human and Humanoid Gaits, Feng et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.21599">Xu et al</a>: Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control, Xu et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.15733">MeshMimic</a>: Geometry-Aware Humanoid Motion Learning through 3D Scene Reconstruction, Zhang et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.16705">Perceptive Humanoid Parkour</a>: Chaining Dynamic Human Skills via Motion Matching, Wu et al.</li>
-        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.16705">VIGOR</a>: Visual Goal-In-Context Inference for Unified Humanoid Fall Safety, Azulay et al.</li>
+        <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.15827">Perceptive Humanoid Parkour</a>: Chaining Dynamic Human Skills via Motion Matching, Wu et al.</li>
+        <li><b>(RA-L 2026)</b> <a href="https://arxiv.org/abs/2602.16511">VIGOR</a>: Unified Perceptive Fall Safety for Humanoids, Azulay et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.16705">HERO</a>: Learning Humanoid End-Effector Control for Open-Vocabulary Visual Loco-Manipulation, Dong et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.04515">EgoActor</a>: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models, Bai et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2602.04412">HoRD</a>: Robust Humanoid Control via History-Conditioned Reinforcement Learning and Online Distillation, Wang et al.</li>
@@ -1118,7 +1119,7 @@ An aggregation of human motion understanding research; feel free to contribute.
     <details open>
     <summary><h3>2025</h3></summary>
     <ul style="margin-left: 5px;">
-        <li><b>(SIGGRAPH Asia 2025)</b> <a href="https://arxiv.org/abs/2505.19086">MaskedManipulator</a>: Versatile Whole-Body Control for Loco-Manipulation, Tessler et al.</li>
+        <li><b>(SIGGRAPH Asia 2025)</b> <a href="https://arxiv.org/abs/2505.19086">MaskedManipulator</a>: Versatile Whole-Body Manipulation, Tessler et al.</li>
         <li><b>(CoRL 2025)</b> <a href="https://lecar-lab.github.io/SoFTA/">Hold My Beer🍻</a>: Learning Gentle Humanoid Locomotion and End-Effector Stabilization Control, Li et al.</li>
         <li><b>(CoRL 2025)</b> <a href="https://robot-trains-robot.github.io/">Robot Trains Robot</a>: Automatic Real-World Policy Adaptation and Learning for Humanoids, Hu et al.</li>
         <li><b>(CoRL 2025)</b> <a href="https://hub-robot.github.io/">HuB</a>: Learning Extreme Humanoid Balance, Zhang et al.</li>
@@ -1161,7 +1162,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.24321">UniAct</a>: Unified Motion Generation and Action Streaming for Humanoid Robots, Jiang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.23650">Do You Have Freestyle?</a>: Expressive Humanoid Locomotion via Audio Control, Li et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.23649">RoboMirror</a>: Understand Before You Imitate for Video to Humanoid Locomotion, Li et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.14689">EGM</a>: Efficiently Learning General Motion Tracking Policy for High Dynamic Humanoid Whole-Body Control, Yang et al.</li>
+        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.19043">EGM</a>: Efficiently Learning General Motion Tracking Policy for High Dynamic Humanoid Whole-Body Control, Yang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.14689">CHIP</a>: Adaptive Compliance for Humanoid Control through Hindsight Perturbation, Chen et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.12230">Spraggett et al</a>: Learning to Get Up Across Morphologies: Zero-Shot Recovery with a Unified Humanoid Policy, Spraggett et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.13093">PvP</a>: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations, Yuan et al.</li>
@@ -1186,7 +1187,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.17925">Switch-JustDance</a>: Benchmarking Whole-Body Motion Tracking Policies Using a Commercial Console Game, Kim et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://viral-humanoid.github.io/">VIRAL</a>: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation, He et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.14756">HMC</a>: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation, Wei et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.14756">Gallant</a>: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains, Ben et al.</li>
+        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.14625">Gallant</a>: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains, Ben et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.11218">Liu et al.</a>: Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning, Liu et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://jc-bao.github.io/spider-project/">SPIDER</a>: Scalable Physics-Informed DExterous Retargeting, Pan et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/pdf/2511.09241">SCHUR</a>: Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots, Wei et al.</li>
@@ -1201,7 +1202,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.25241">Huang et al</a>: One-shot Humanoid Whole-body Motion Learning, Huang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.26280">Thor</a>: Towards Human-Level Whole-Body Reactions for Intense Contact-Rich Environments, Li et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.26236">PHUMA</a>: Building the Bridge Between Off-the-Shelf VLMs and the Physical World, Lee et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.26280">Kwon et al</a>: A Humanoid Visual-Tactile-Action Dataset for Contact-Rich Manipulation, Kwon et al.</li>
+        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2510.25725">Kwon et al</a>: A Humanoid Visual-Tactile-Action Dataset for Contact-Rich Manipulation, Kwon et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2511.00041">Endowing GPT-4 with a Humanoid Body</a>: Building the Bridge Between Off-the-Shelf VLMs and the Physical World, Jian et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://humanoid-goalkeeper.github.io/Goalkeeper/">Humanoid Goalkeeper</a>: Learning from Position Conditioned Task-Motion Constraints, Ren et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://gmargo11.github.io/softmimic/">SoftMimic</a>: Learning Compliant Whole-body Control from Examples, Margolis et al.</li>
@@ -1294,7 +1295,6 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.22459">Lutz et al</a>: Control of Humanoid Robots with Parallel Mechanisms using Kinematic Actuation Models, Lutz et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.14734">GR00T N1</a>: An Open Foundation Model for Generalist Humanoid Robots, NVIDIA.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://styleloco.github.io/">StyleLoco</a>: Generative Adversarial Distillation for Natural Humanoid Robot Locomotion, Ma et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.14637">KINESIS</a>: Reinforcement Learning-Based Motion Imitation for Physiologically Plausible Musculoskeletal Motor Control, Simos et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://sites.google.com/view/humanoid-gmp">GMP</a>: Natural Humanoid Robot Locomotion with Generative Motion Prior, Zhang et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.00692">Sun et al</a>: Learning Perceptive Humanoid Locomotion over Challenging Terrain, Sun et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.00923">HWC-Loco</a>: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion, Lin et al.</li>
@@ -1390,7 +1390,13 @@ An aggregation of human motion understanding research; feel free to contribute.
 <ul style="margin-left: 5px;">
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2605.21421">AIGaitor</a>: Privacy-preserving and cloud-free motion analysis for everyone, using edge computing, Reddy et al.</li>
     <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2605.15650">MyoChallenge 2025</a>: A New Benchmark for Human Athletic Intelligence, Wang et al.</li>
-    <li><b>(npj 2025)</b> <a href="https://arxiv.org/abs/2602.15684">Kiki et al</a>: Estimating Human Muscular Fatigue in Dynamic Collaborative Robotic Tasks with Learning-Based Models, Kiki et al.</li>
+    <li><b>(Nature Communications 2026)</b> <a href="https://www.nature.com/articles/s41467-026-78732-1">CADS</a>: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography, Xu et al.</li>
+    <li><b>(npj Digital Medicine 2026)</b> <a href="https://intelligentsensingandrehabilitation.github.io/MonocularBiomechanics/">Portable Biomechanics Laboratory</a> enables clinically accessible movement analysis from a handheld smartphone, Peiffer et al.</li>
+    <li><b>(IJRR 2026)</b> <a href="https://k2muse.github.io/">K2MUSE</a>: A human lower-limb multimodal walking dataset spanning task and acquisition variability for rehabilitation robotics, Li et al.</li>
+    <li><b>(Nature Biomedical Engineering 2026)</b> <a href="https://github.com/stanfordnmbl/GaitDynamics">GaitDynamics</a>: a generative foundation model for analyzing human walking and running, Tan et al.</li>
+    <li><b>(ICRA 2026)</b> <a href="https://arxiv.org/abs/2503.14637">KINESIS</a>: Motion Imitation for Human Musculoskeletal Locomotion, Simos et al.</li>
+    <li><b>(WACV 2026)</b> <a href="https://vadeli.github.io/GAITGen/">GAITGen</a>: Disentangled Motion-Pathology Impaired Gait Generative Model – Bringing Motion Generation to the Clinical Domain, Adeli et al.</li>
+    <li><b>(ICRA 2026)</b> <a href="https://arxiv.org/abs/2602.15684">Kiki et al</a>: Estimating Human Muscular Fatigue in Dynamic Collaborative Robotic Tasks with Learning-Based Models, Kiki et al.</li>
     <li><b>(npj 2025)</b> <a href="https://www.nature.com/articles/s41746-025-01677-0">Xiang et al</a>: Integrating personalized shape prediction, biomechanical modeling, and wearables for bone stress prediction in runners, Xiang et al.</li>
     <li><b>(CVPR 2025)</b> <a href="https://isshikihugh.github.io/HSMR/">HSMR</a>: Reconstructing Humans with A Biomechanically Accurate Skeleton, Xia et al.</li>
     <li><b>(CVPR 2025)</b> <a href="https://foruck.github.io/HDyS">HDyS</a>: Homogeneous Dynamics Space for Heterogeneous Humans, Liu et al.</li>
@@ -1399,20 +1405,14 @@ An aggregation of human motion understanding research; feel free to contribute.
     <li><b>(ACM Sensys 2025)</b> <a href="https://arxiv.org/abs/2503.01768">SHADE-AD</a>: An LLM-Based Framework for Synthesizing Activity Data of Alzheimer’s Patients, Fu et al.</li>
     <li><b>(JEB 2025)</b> <a href="https://journals.biologists.com/jeb/article/228/Suppl_1/JEB248125/367009/Behavioural-energetics-in-human-locomotion-how">McAllister et al</a>: Behavioural energetics in human locomotion: how energy use influences how we move, McAllister et al.</li>
     <li><b>(WACV 2025)</b> <a href="https://arxiv.org/abs/2406.09788">OpenCapBench</a>: A Benchmark to Bridge Pose Estimation and Biomechanics, Gozlan et al.</li>
-    <li><b>(RA-L 2025)</b> <a href="https://arxiv.org/abs/2504.10102">Mobedi et al</a>: A Framework for Adaptive Load Redistribution in Human-Exoskeleton-Cobot Systems, Mobedi et al.</li>
-    <li><b>(Preprint 2025)</b> <a href="https://github.com/stanfordnmbl/GaitDynamics">GaitDynamics</a>: A Foundation Model for Analyzing Gait Dynamics, Tan et al.</li>
-    <li><b>(bioRxiv 2025)</b> <a href="https://www.biorxiv.org/content/10.1101/2025.06.24.660703v1.full.pdf">Richards et al</a>: Visualising joint force-velocity proper es in musculoskeletal models, Richards et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.19692">Beyond Motion Pattern</a>: An Empirical Study of Physical Forces for Human Motion Understanding, Dao et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://intelligentsensingandrehabilitation.github.io/MonocularBiomechanics/">CADS</a>: A Comprehensive Anatomical Dataset and Segmentation for Whole-Body Anatomy in Computed Tomography, Xu et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://intelligentsensingandrehabilitation.github.io/MonocularBiomechanics/">Portable Biomechanics Laboratory</a>: Clinically Accessible Movement Analysis from a Handheld Smartphone, Peiffer et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2507.01340">Le et al</a>: Physics-informed Ground Reaction Dynamics from Human Motion Capture, Le et al.</li>
+    <li><b>(RA-L 2025)</b> <a href="https://arxiv.org/abs/2504.10066">Mobedi et al</a>: A Framework for Adaptive Load Redistribution in Human-Exoskeleton-Cobot Systems, Mobedi et al.</li>
+    <li><b>(Royal Society Open Science 2025)</b> <a href="https://doi.org/10.1098/rsos.251066">Visualizing joint force–velocity properties in musculoskeletal models</a>, Richards and Murtola.</li>
+    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2512.20451">Beyond Motion Pattern</a>: An Empirical Study of Physical Forces for Human Motion Understanding, Dao et al.</li>
+    <li><b>(HSI 2025)</b> <a href="https://arxiv.org/abs/2507.01340">Le et al</a>: Physics-informed Ground Reaction Dynamics from Human Motion Capture, Le et al.</li>
     <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2506.00071">SMS-Human</a>: Human sensory-musculoskeletal modeling and control of whole-body movements, Zuo et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://k2muse.github.io/">K2MUSE</a>: A Large-scale Human Lower limb Dataset of Kinematics, Kinetics, amplitude Mode Ultrasound and Surface Electromyography, Li et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2504.10102">A Human-Sensitive Controller</a>: Adapting to Human Ergonomics and Physical Constraints via Reinforcement Learning, Almeida et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2504.10294">Ankle Exoskeletons in Walking and Load-Carrying Tasks</a>: Insights into Biomechanics and Human-Robot Interaction, Almeida et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://vadeli.github.io/GAITGen/">GAITGen</a>: Disentangled Motion-Pathology Impaired Gait Generative Model, Adeli et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2503.14637">KINESIS</a>: Reinforcement Learning-Based Motion Imitation for Physiologically Plausible Musculoskeletal Motor Control, Simos et al.</li>
-    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2502.06486">Cotton et al</a>: Biomechanical Reconstruction with Confidence Intervals from Multiview Markerless Motion Capture, Cotton et al.</li>
+    <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2504.10102">A Human-Sensitive Controller</a>: Adapting to Human Musculoskeletal Disorder-Related Constraints via Reinforcement Learning, Martins et al.</li>
+    <li><b>(IRBM 2025)</b> <a href="https://arxiv.org/abs/2504.10294">Ankle Exoskeletons in Walking and Load-Carrying Tasks</a>: Insights into Biomechanics and Human-Robot Interaction, Almeida et al.</li>
+    <li><b>(EMBC 2025)</b> <a href="https://arxiv.org/abs/2502.06486">Biomechanical Reconstruction with Confidence Intervals from Multiview Markerless Motion Capture</a>, Cotton and Sinz.</li>
     <li><b>(BiorXiv 2024)</b> <a href="https://www.biorxiv.org/content/10.1101/2024.12.30.630841v1.full.pdf">Lai et al</a>: Mapping Grip Force to Muscular Activity Towards Understanding Upper Limb Musculoskeletal Intent using a Novel Grip Strength Model, Lai et al.</li>
     <li><b>(ROBIO 2024)</b> <a href="https://arxiv.org/abs/2502.13760">Wu et al</a>: Muscle Activation Estimation by Optimizing the Musculoskeletal Model for Personalized Strength and Conditioning Training, Wu et al.</li>
     <li><b>(IROS 2024)</b> <a href="https://arxiv.org/abs/2412.18869">Shahriari et al</a>:  Enhancing Robustness in Manipulability Assessment: The Pseudo-Ellipsoid Approach, Shahriari et al.</li>
@@ -1429,13 +1429,13 @@ An aggregation of human motion understanding research; feel free to contribute.
     <li><b>(Multibody System Dynamics 2024)</b> <a href="https://github.com/ainlamyae/Human3.6Mplus">Human3.6M+</a>: Using musculoskeletal models to generate physically-consistent data for 3D human pose, kinematic, dynamic, and muscle estimation, Nasr et al.</li>
     <li><b>(CVPR 2024)</b> <a href="https://hit.is.tue.mpg.de/">HIT</a>: Estimating Internal Human Implicit Tissues from the Body Surface, Keller et al.</li>
     <li><b>(Frontiers in Neuroscience 2024)</b> <a href="https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2024.1388742/full">Dai et al</a>: Full-body pose reconstruction and correction in virtual reality for rehabilitation training, Dai et al.</li>
-    <li><b>(ICRA 2024)</b> <a href="https://arxiv.org/abs/2312.05473.pdf">Self Model for Embodied Intelligence</a>: Modeling Full-Body Human Musculoskeletal System and Locomotion Control with Hierarchical Low-Dimensional Representation, He et al.</li>
+    <li><b>(ICRA 2024)</b> <a href="https://arxiv.org/abs/2312.05473">Self Model for Embodied Intelligence</a>: Modeling Full-Body Human Musculoskeletal System and Locomotion Control with Hierarchical Low-Dimensional Representation, Zuo et al.</li>
     <li><b>(SIGGRAPH Asia 2023)</b> <a href="https://vcai.mpi-inf.mpg.de/projects/FatiguedMovements/">Fatigued Movements</a>: Discovering Fatigued Movements for Virtual Character Animation, Cheema et al.</li>
     <li><b>(SIGGRAPH Asia 2023)</b> <a href="https://skel.is.tue.mpg.de/">SKEL</a>: From skin to skeleton: Towards biomechanically accurate 3d digital humans, Keller et al.</li>
     <li><b>(SIGGRAPH Asia 2023)</b> <a href="https://pku-mocca.github.io/MuscleVAE-page/">MuscleVAE</a>: Model-Based Controllers of Muscle-Actuated Characters, Feng et al.</li>
     <li><b>(SIGGRAPH 2023)</b> <a href="https://github.com/namjohn10/BidirectionalGaitNet">Bidirectional GaitNet</a>: Bidirectional GaitNet, Park et al.</li>
     <li><b>(SIGGRAPH 2023)</b> <a href="https://arxiv.org/abs/2305.04995">Lee et al.</a>: Anatomically Detailed Simulation of Human Torso, Lee et al.</li>
-    <li><b>(ICCV 2023)</b> <a href="https://musclesinaction.cs.columbia.edu/">MiA</a>: Muscles in Action, Chiquer et al.</li>
+    <li><b>(ICCV 2023)</b> <a href="https://musclesinaction.cs.columbia.edu/">MiA</a>: Muscles in Action, Chiquier and Vondrick.</li>
     <li><b>(CVPR 2022)</b> <a href="https://osso.is.tue.mpg.de/">OSSO</a>: Obtaining Skeletal Shape from Outside, Keller et al.</li>
     <li><b>(Scientific Data 2022)</b> <a href="https://www.nature.com/articles/s41597-022-01188-7">Xing et al</a>: Functional movement screen dataset collected with two Azure Kinect depth sensors, Xing et al.</li>
     <li><b>(NCA 2020)</b> <a href="https://link.springer.com/article/10.1007/s00521-019-04658-z">Zell et al</a>: Learning inverse dynamics for human locomotion analysis, Zell et al.</li>
@@ -1466,12 +1466,14 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.09324">Structure-Aware Fine-Grained Gaussian Splatting</a>: for Expressive Avatar Reconstruction, Su et al.</li>
         <li><b>(ArXiv 2026)</b> <a href="https://arxiv.org/abs/2604.07273">GenLCA</a>: 3D Diffusion for Full-Body Avatars from In-the-Wild Videos, Wu et al.</li>
         <li><b>(CVPR 2026)</b> <a href="https://arxiv.org/abs/2604.04787">AvatarPointillist</a>: AutoRegressive 4D Gaussian Avatarization, Liu et al.</li>
+        <li><b>(ECCV 2026)</b> <a href="https://pokerman8.github.io/SKEL-CF/">SKEL-CF</a>: Coarse-to-Fine Biomechanical Skeleton and Surface Mesh Recovery, Li et al.</li>
+        <li><b>(npj Digital Medicine 2026)</b> <a href="https://intelligentsensingandrehabilitation.github.io/MonocularBiomechanics/">Portable Biomechanics Laboratory</a> enables clinically accessible movement analysis from a handheld smartphone, Peiffer et al.</li>
+        <li><b>(TPAMI 2026)</b> <a href="https://caizhongang.com/projects/SMPLer-X/">SMPLest-X</a>: Ultimate Scaling for Expressive Human Pose and Shape Estimation, Yin et al.</li>
     </ul></details>
     <details open>
     <summary><h3>2025</h3></summary>
     <ul style="margin-left: 5px;">
         <li><b>(Arxiv 2025)</b> <a href="https://arxiv.org/abs/2511.19326">MonoMSK</a>: Monocular 3D Musculoskeletal Dynamics Estimation, Koleini et al.</li>
-        <li><b>(Arxiv 2025)</b> <a href="https://pokerman8.github.io/SKEL-CF/">SKEL-CF</a>: Coarse-to-Fine Biomechanical Skeleton and Surface Mesh Recovery, Li et al.</li>
         <li><b>(ICCV 2025)</b> <a href="https://diffuman4d.github.io/">Diffuman4D</a>: 4D Consistent Human View Synthesis from Sparse-View Videos with Spatio-Temporal Diffusion Models, Jin et al.</li>
         <li><b>(ICCV 2025)</b> <a href="https://boqian-li.github.io/ETCH/">ETCH</a>: Generalizing Body Fitting to Clothed Humans via Equivariant Tightness, Li et al.</li>
         <li><b>(ICML 2025)</b> <a href="https://arxiv.org/pdf/2505.10250">ADHMR</a>: Aligning Diffusion-based Human Mesh Recovery via Direct Preference Optimization, Shen et al.</li>
@@ -1492,8 +1494,6 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ICLR 2025)</b> <a href="https://www.liuisabella.com/DG-Mesh/">Dynamic Gaussians Mesh</a>: Consistent Mesh Reconstruction from Dynamic Scenes, Liu et al.</li>
         <li><b>(3DV 2025)</b> <a href="https://camerahmr.is.tue.mpg.de/">CameraHMR</a>: Aligning People with Perspective, Patel et al.</li>
         <li><b>(ArXiv 2025)</b> <a href="https://arxiv.org/abs/2508.03313">BaroPoser</a>: Real-time Human Motion Tracking from IMUs and Barometers in Everyday Devices, Zhang et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://intelligentsensingandrehabilitation.github.io/MonocularBiomechanics/">Portable Biomechanics Laboratory</a>: Clinically Accessible Movement Analysis from a Handheld Smartphone, Peiffer et al.</li>
-        <li><b>(ArXiv 2025)</b> <a href="https://caizhongang.com/projects/SMPLer-X/">SMPLest-X</a>: CUltimate Scaling for Expressive Human Pose and Shape Estimation, Yin et al.</li>
     </ul></details>
     <details open>
     <summary><h3>2024</h3></summary>
@@ -1561,7 +1561,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(CVPR 2024)</b> <a href="https://zc-alexfan.github.io/hold">HOLD</a>:Category-agnostic 3D Reconstruction of Interacting Hands and Objects from Video, Fan et al.</li>
         <li><b>(CVPR 2024)</b> <a href="https://virtualhumans.mpi-inf.mpg.de/procigen-hdm/">Xie et al</a>: Template Free Reconstruction of Human-object Interaction with Procedural Interaction Generation, Xie et al.</li>
         <li><b>(ACM MM 2024)</b> <a href="https://huochf.github.io/WildHOI/">WildHOI</a>: Monocular Human-Object Reconstruction in the Wild, Huo et al.</li>
-        <li><b>(ICCV 2023)</b> <a href="https://deco.is.tue.mpg.de/">DECO</a>: Dense Estimation of 3D Human-Scene COntact in the Wild, Tripathi1 et al.</li>
+        <li><b>(ICCV 2023)</b> <a href="https://deco.is.tue.mpg.de/">DECO</a>: Dense Estimation of 3D Human-Scene COntact in the Wild, Tripathi et al.</li>
         <li><b>(CVPR 2022)</b> <a href="https://virtualhumans.mpi-inf.mpg.de/behave/">BEHAVE</a>: Dataset and Method for Tracking Human Object Interactions, Bhatnagar et al.</li>
         <li><b>(CVPR 2022)</b> <a href="https://mover.is.tue.mpg.de/">MOVER</a>: Human-Aware Object Placement for Visual Environment Reconstruction, Yi et al.</li>
     </ul></details>
@@ -1574,7 +1574,7 @@ An aggregation of human motion understanding research; feel free to contribute.
         <li><b>(ECCV 2024)</b> <a href="https://lxxue.github.io/human-scene-recon/">HSR</a>: Holistic 3D Human-Scene Reconstruction from Monocular Videos, Xue et al.</li>
         <li><b>(CVPR 2024)</b> <a href="https://machinelearning.apple.com/research/hugs">HUGS</a>: Human Gaussian Splats, Kocabas et al.</li>
         <li><b>(ArXiv 2024)</b> <a href="https://yongtaoge.github.io/projects/humanwild/">Ge et al</a>: 3D Human Reconstrution in the Wild with Synthetic Data using Generative Models, Ge et al.</li>
-        <li><b>(ICCV 2023)</b> <a href="https://deco.is.tue.mpg.de/">DECO</a>: Dense Estimation of 3D Human-Scene COntact in the Wild, Tripathi1 et al.</li>
+        <li><b>(ICCV 2023)</b> <a href="https://deco.is.tue.mpg.de/">DECO</a>: Dense Estimation of 3D Human-Scene COntact in the Wild, Tripathi et al.</li>
         <li><b>(ICCV 2023)</b> <a href="https://sanweiliti.github.io/egohmr/egohmr.html">EgoHMR</a>: Probabilistic Human Mesh Recovery in 3D Scenes from Egocentric Views, Zhang et al.</li>
         <li><b>(CVPR 2023)</b> <a href="http://www.lidarhumanmotion.net/sloper4d">SLOPER4D</a>: A Scene-Aware Dataset for Global 4D Human Pose Estimation in Urban Environments, Dai et al.</li>
         <li><b>(CVPR 2022)</b> <a href="https://mover.is.tue.mpg.de/">MOVER</a>: Human-Aware Object Placement for Visual Environment Reconstruction, Yi et al.</li>
